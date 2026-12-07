@@ -5450,8 +5450,6 @@ pub mod peer_online {
                 bail!("Invalid server address: {}", rendezvous_server);
             }
         }
-        let online_server = format!("{}:{}", tmp[0], port - 1);
-        connect_tcp(online_server, CONNECT_TIMEOUT).await
     }
 
     async fn query_online_states_(
